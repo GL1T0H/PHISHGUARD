@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PHISHGUARD is a cybersecurity awareness platform that helps users identify phishing attacks and stay safe online.">
+
+    <title>Learn | PHISHGUARD</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/pages.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- navbar -->
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">P</span>
+                <span class="brand-name">PHISH<span>GUARD</span></span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="learn.html" class="active">Learn</a></li>
+                <li><a href="analysis.html">Email Analysis</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+            </ul>
+
+            <a href="contact.html" class="nav-button">Report Phishing</a>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="container page-hero">
+
+            <span class="section-label">LEARN</span>
+
+            <h1>How <span>Phishing</span> Works</h1>
+
+            <p>Six common attack types, what each one looks like, and the signs that give it away.</p>
+
+        </section>
+
+
+        <!-- the id lets links like learn.html#types jump to this section -->
+        <section class="container page-section" id="types">
+
+            <h2>Types of phishing</h2>
+
+            <div class="accordion">
+
+                <details open>
+                    <summary>Email phishing</summary>
+                    <p>Mass emails posing as banks, delivery companies or online services, asking you to click a link or open an attachment.</p>
+                    <p><strong>Red flags:</strong> Generic greeting, urgent deadline, sender domain that does not match the brand.</p>
+                </details>
+
+
+                <details>
+                    <summary>Spear phishing</summary>
+                    <p>A targeted attack. The attacker researches you and writes a message that feels personal and believable.</p>
+                    <p><strong>Red flags:</strong> References to real colleagues or projects, requests that skip the normal process.</p>
+                </details>
+
+
+                <details>
+                    <summary>Smishing (SMS phishing)</summary>
+                    <p>Fake text messages about parcels, bank alerts or prizes, usually with a short link.</p>
+                    <p><strong>Red flags:</strong> Shortened links, unknown numbers, panic about money or deliveries.</p>
+                </details>
+
+
+                <details>
+                    <summary>Vishing (voice phishing)</summary>
+                    <p>Phone calls from someone pretending to be your bank, IT support or a government office.</p>
+                    <p><strong>Red flags:</strong> Asks for codes or passwords, claims an emergency, urges you not to hang up.</p>
+                </details>
+
+
+                <details>
+                    <summary>Fake websites</summary>
+                    <p>Copies of real login pages hosted on lookalike domains to capture your credentials.</p>
+                    <p><strong>Red flags:</strong> Misspelled domain, login page reached from an unexpected link.</p>
+                </details>
+
+
+                <details>
+                    <summary>Business email compromise</summary>
+                    <p>Attackers pose as a manager or supplier to request a payment or change bank details.</p>
+                    <p><strong>Red flags:</strong> Changed payment details, secrecy, a new address claiming to be an executive.</p>
+                </details>
+
+            </div>
+
+        </section>
+
+
+        <section class="container page-section" id="channels">
+
+            <h2>Attack channels at a glance</h2>
+
+            <!-- table: caption is the title, thead holds the headings, tbody holds the rows -->
+            <table>
+
+                <caption>Where phishing happens and what it usually says</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Channel</th>
+                        <th scope="col">Name</th>
+                        <th scope="col">Typical lure</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Email</td>
+                        <td>Phishing</td>
+                        <td>"Your account will be suspended"</td>
+                    </tr>
+                    <tr>
+                        <td>SMS</td>
+                        <td>Smishing</td>
+                        <td>"Your parcel could not be delivered"</td>
+                    </tr>
+                    <tr>
+                        <td>Phone call</td>
+                        <td>Vishing</td>
+                        <td>"This is your bank's fraud department"</td>
+                    </tr>
+                    <tr>
+                        <td>Website</td>
+                        <td>Spoofing</td>
+                        <td>A lookalike login page</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <section class="container page-section" id="media">
+
+            <h2>Watch and listen</h2>
+
+            <p>
+                A short video introduction and a sample of a vishing call.
+                The files in the assets folder are placeholders, replace them
+                with your own recordings using the same names.
+            </p>
+
+            <div class="two-col">
+
+                <div class="panel">
+
+                    <h3>Video: what is phishing?</h3>
+
+                    <!-- video: controls shows the player buttons, poster is the image before play.
+                         Two source tags so every browser finds a format it can play -->
+                    <video controls preload="metadata" poster="../assets/images/video-poster.png">
+                        <source src="../assets/videos/phishing-intro.mp4" type="video/mp4">
+                        <source src="../assets/videos/phishing-intro.webm" type="video/webm">
+                        Your browser does not support the video tag.
+                    </video>
+
+                </div>
+
+                <div class="panel">
+
+                    <h3>Audio: a vishing call</h3>
+
+                    <p>Listen for pressure, urgency and requests for codes.</p>
+
+                    <audio controls>
+                        <source src="../assets/audio/vishing-sample.mp3" type="audio/mpeg">
+                        <source src="../assets/audio/vishing-sample.ogg" type="audio/ogg">
+                        Your browser does not support the audio tag.
+                    </audio>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="container page-section" id="protection">
+
+            <h2>How to protect yourself</h2>
+
+            <div class="two-col">
+
+                <div class="panel">
+
+                    <h3>Do</h3>
+
+                    <ul>
+                        <li>Pause when a message feels urgent</li>
+                        <li>Contact organizations through official channels</li>
+                        <li>Use a different strong password for every account</li>
+                        <li>Turn on multi-factor authentication</li>
+                    </ul>
+
+                </div>
+
+                <div class="panel">
+
+                    <h3>Don't</h3>
+
+                    <ul>
+                        <li>Open unexpected attachments</li>
+                        <li>Enter credentials after clicking an email link</li>
+                        <li>Share codes, PINs or passwords</li>
+                        <li>Trust a link only because it looks familiar</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="note">
+                <p>
+                    <strong>Rule of thumb:</strong> real organizations rarely ask for
+                    passwords or codes by email, text or phone. When in doubt, contact
+                    them through a channel you already trust.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- footer -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-container">
+
+                <div class="footer-about">
+
+                    <a href="../index.html" class="logo">
+                        <span class="logo-icon">P</span>
+                        <span class="brand-name">PHISH<span>GUARD</span></span>
+                    </a>
+
+                    <p>
+                        Building a safer digital world through
+                        cybersecurity awareness and education.
+                    </p>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h3>Quick Links</h3>
+
+                    <ul>
+                        <li><a href="learn.html">Learn</a></li>
+                        <li><a href="analysis.html">Email Analysis</a></li>
+                        <li><a href="quiz.html">Security Quiz</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h3>Resources</h3>
+
+                    <ul>
+                        <li><a href="learn.html#protection">Protection Guide</a></li>
+                        <li><a href="contact.html">Report Phishing</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>Powered By Jana Mokhtar (2026 PHISHGUARD).</p>
+                <p>Learn. Detect. Protect.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

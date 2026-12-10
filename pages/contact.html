@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PHISHGUARD is a cybersecurity awareness platform that helps users identify phishing attacks and stay safe online.">
+
+    <title>Report Phishing | PHISHGUARD</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/pages.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- navbar -->
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">P</span>
+                <span class="brand-name">PHISH<span>GUARD</span></span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="learn.html">Learn</a></li>
+                <li><a href="analysis.html">Email Analysis</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+            </ul>
+
+            <a href="contact.html" class="nav-button">Report Phishing</a>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="container page-hero">
+
+            <span class="section-label">REPORT</span>
+
+            <h1>Report a <span>Phishing Attempt</span></h1>
+
+            <p>
+                Received something suspicious? Describe it here so it can be
+                documented and shared with your security team.
+            </p>
+
+        </section>
+
+
+        <section class="container page-section">
+
+            <div class="two-col">
+
+                <form action="#" method="post">
+
+                    <fieldset>
+
+                        <legend>Your details</legend>
+
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                    </fieldset>
+
+                    <fieldset>
+
+                        <legend>The suspicious message</legend>
+
+                        <label for="type">Type of message</label>
+                        <select id="type" name="type">
+                            <option>Email</option>
+                            <option>SMS</option>
+                            <option>Phone call</option>
+                            <option>Website</option>
+                        </select>
+
+                        <label for="sender">Sender or phone number</label>
+                        <input type="text" id="sender" name="sender" placeholder="security@paypa1-support.com">
+
+                        <label for="details">What did it ask for?</label>
+                        <textarea id="details" name="details" placeholder="Describe the message and any links or attachments"></textarea>
+
+                        <label class="option">
+                            <input type="checkbox" name="clicked">
+                            I clicked a link or opened an attachment
+                        </label>
+
+                    </fieldset>
+
+                    <div class="form-buttons">
+                        <button type="submit" class="btn btn-primary">Submit report</button>
+                        <button type="reset" class="btn btn-secondary">Clear form</button>
+                    </div>
+
+                </form>
+
+
+                <div class="panel">
+
+                    <h3>What to do right now</h3>
+
+                    <ul>
+                        <li>Do not click links or reply to the message</li>
+                        <li>Take a screenshot of the sender, subject and content</li>
+                        <li>Use your email provider's report button</li>
+                        <li>Delete the message afterwards</li>
+                        <li>If you already clicked: change your password, enable MFA and contact your bank if you shared payment details</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- footer -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-container">
+
+                <div class="footer-about">
+
+                    <a href="../index.html" class="logo">
+                        <span class="logo-icon">P</span>
+                        <span class="brand-name">PHISH<span>GUARD</span></span>
+                    </a>
+
+                    <p>
+                        Building a safer digital world through
+                        cybersecurity awareness and education.
+                    </p>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h3>Quick Links</h3>
+
+                    <ul>
+                        <li><a href="learn.html">Learn</a></li>
+                        <li><a href="analysis.html">Email Analysis</a></li>
+                        <li><a href="quiz.html">Security Quiz</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h3>Resources</h3>
+
+                    <ul>
+                        <li><a href="learn.html#protection">Protection Guide</a></li>
+                        <li><a href="contact.html">Report Phishing</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>Powered By Jana Mokhtar (2026 PHISHGUARD).</p>
+                <p>Learn. Detect. Protect.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

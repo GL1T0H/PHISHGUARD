@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PHISHGUARD is a cybersecurity awareness platform that helps users identify phishing attacks and stay safe online.">
+
+    <title>Email Analysis | PHISHGUARD</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/pages.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- navbar -->
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">P</span>
+                <span class="brand-name">PHISH<span>GUARD</span></span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="learn.html">Learn</a></li>
+                <li><a href="analysis.html" class="active">Email Analysis</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+            </ul>
+
+            <a href="contact.html" class="nav-button">Report Phishing</a>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="container page-hero">
+
+            <span class="section-label">EMAIL ANALYSIS LAB</span>
+
+            <h1>Inspect a <span>Suspicious Email</span></h1>
+
+            <p>Read the sample below, find the warning signs yourself, then compare with the tables.</p>
+
+        </section>
+
+
+        <section class="container page-section">
+
+            <h2>The sample email</h2>
+
+            <!-- iframe shows another html page inside this one -->
+            <iframe src="../assets/sample-email.html" title="Sample phishing email"></iframe>
+
+        </section>
+
+
+        <section class="container page-section">
+
+            <h2>Red flags explained</h2>
+
+            <table>
+
+                <caption>What gives this email away</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Where</th>
+                        <th scope="col">What you see</th>
+                        <th scope="col">Why it is suspicious</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Sender</td>
+                        <td>security@paypa1-support.com</td>
+                        <td>The number 1 replaces the letter l in the domain</td>
+                    </tr>
+                    <tr>
+                        <td>Subject</td>
+                        <td>URGENT: account suspended</td>
+                        <td>Creates panic so you act without thinking</td>
+                    </tr>
+                    <tr>
+                        <td>Greeting</td>
+                        <td>Dear Customer</td>
+                        <td>A real company would use your name</td>
+                    </tr>
+                    <tr>
+                        <td>Body</td>
+                        <td>Verify within 24 hours</td>
+                        <td>A threat plus a short deadline</td>
+                    </tr>
+                    <tr>
+                        <td>Button</td>
+                        <td>Verify My Account</td>
+                        <td>Hover to see the real address before clicking</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <section class="container page-section">
+
+            <h2>Real domain or fake domain?</h2>
+
+            <table>
+
+                <caption>Common lookalike tricks</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Real</th>
+                        <th scope="col">Fake</th>
+                        <th scope="col">Trick</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td class="good">paypal.com</td>
+                        <td class="bad">paypa1.com</td>
+                        <td>Number instead of a letter</td>
+                    </tr>
+                    <tr>
+                        <td class="good">microsoft.com</td>
+                        <td class="bad">rnicrosoft.com</td>
+                        <td>"rn" looks like "m"</td>
+                    </tr>
+                    <tr>
+                        <td class="good">amazon.com</td>
+                        <td class="bad">amazon-support.net</td>
+                        <td>Extra words and a different ending</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+            <div class="note">
+                <p>Ready to test yourself? <a href="quiz.html" class="text-link">Take the quiz →</a></p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- footer -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-container">
+
+                <div class="footer-about">
+
+                    <a href="../index.html" class="logo">
+                        <span class="logo-icon">P</span>
+                        <span class="brand-name">PHISH<span>GUARD</span></span>
+                    </a>
+
+                    <p>
+                        Building a safer digital world through
+                        cybersecurity awareness and education.
+                    </p>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h3>Quick Links</h3>
+
+                    <ul>
+                        <li><a href="learn.html">Learn</a></li>
+                        <li><a href="analysis.html">Email Analysis</a></li>
+                        <li><a href="quiz.html">Security Quiz</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h3>Resources</h3>
+
+                    <ul>
+                        <li><a href="learn.html#protection">Protection Guide</a></li>
+                        <li><a href="contact.html">Report Phishing</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>Powered By Jana Mokhtar (2026 PHISHGUARD).</p>
+                <p>Learn. Detect. Protect.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

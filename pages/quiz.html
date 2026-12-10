@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PHISHGUARD is a cybersecurity awareness platform that helps users identify phishing attacks and stay safe online.">
+
+    <title>Quiz | PHISHGUARD</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/pages.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- navbar -->
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">P</span>
+                <span class="brand-name">PHISH<span>GUARD</span></span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="learn.html">Learn</a></li>
+                <li><a href="analysis.html">Email Analysis</a></li>
+                <li><a href="quiz.html" class="active">Quiz</a></li>
+            </ul>
+
+            <a href="contact.html" class="nav-button">Report Phishing</a>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="container page-hero">
+
+            <span class="section-label">SECURITY ASSESSMENT</span>
+
+            <h1>Phishing <span>Awareness Quiz</span></h1>
+
+            <p>Five questions. Pick your answers, then open the answer key to check yourself.</p>
+
+        </section>
+
+
+        <section class="container page-section">
+
+            <form action="#" method="get">
+
+                <!-- fieldset groups the question, radio buttons with the same name allow one choice -->
+                <fieldset class="question">
+
+                    <legend>1. What is phishing?</legend>
+
+                    <label class="option">
+                        <input type="radio" name="q1" value="0">
+                        A virus that deletes files
+                    </label>
+
+                    <label class="option">
+                        <input type="radio" name="q1" value="1">
+                        A social engineering attack that tricks people into revealing information
+                    </label>
+
+                    <label class="option">
+                        <input type="radio" name="q1" value="2">
+                        A firewall setting
+                    </label>
+
+                </fieldset>
+
+                <!-- fieldset groups the question, radio buttons with the same name allow one choice -->
+                <fieldset class="question">
+
+                    <legend>2. Which sender address is most suspicious?</legend>
+
+                    <label class="option">
+                        <input type="radio" name="q2" value="0">
+                        support@paypal.com
+                    </label>
+
+                    <label class="option">
+                        <input type="radio" name="q2" value="1">
+                        support@paypa1-help.com
+                    </label>
+
+                    <label class="option">
+                        <input type="radio" name="q2" value="2">
+                        no-reply@paypal.com
+                    </label>
+
+                </fieldset>
+
+                <!-- fieldset groups the question, radio buttons with the same name allow one choice -->
+                <fieldset class="question">
+
+                    <legend>3. An email says your account closes in 24 hours. What should you do?</legend>
+
+                    <label class="option">
+                        <input type="radio" name="q3" value="0">
+                        Click the link quickly
+                    </label>
+
+                    <label class="option">
+                        <input type="radio" name="q3" value="1">
+                        Reply with your password
+                    </label>
+
+                    <label class="option">
+                        <input type="radio" name="q3" value="2">
+                        Open the official site yourself and check
+                    </label>
+
+                </fieldset>
+
+                <!-- fieldset groups the question, radio buttons with the same name allow one choice -->
+                <fieldset class="question">
+
+                    <legend>4. Which attachment is most dangerous?</legend>
+
+                    <label class="option">
+                        <input type="radio" name="q4" value="0">
+                        report.pdf
+                    </label>
+
+                    <label class="option">
+                        <input type="radio" name="q4" value="1">
+                        invoice.pdf.exe
+                    </label>
+
+                    <label class="option">
+                        <input type="radio" name="q4" value="2">
+                        photo.jpg
+                    </label>
+
+                </fieldset>
+
+                <!-- fieldset groups the question, radio buttons with the same name allow one choice -->
+                <fieldset class="question">
+
+                    <legend>5. A caller from your bank asks for the code just sent to your phone. You should...</legend>
+
+                    <label class="option">
+                        <input type="radio" name="q5" value="0">
+                        Read it out
+                    </label>
+
+                    <label class="option">
+                        <input type="radio" name="q5" value="1">
+                        Hang up and call the bank's official number
+                    </label>
+
+                    <label class="option">
+                        <input type="radio" name="q5" value="2">
+                        Ask them to email it
+                    </label>
+
+                </fieldset>
+
+                <div class="form-buttons">
+                    <button type="reset" class="btn btn-secondary">Reset answers</button>
+                </div>
+
+            </form>
+
+            <details class="answers">
+
+                <summary>Show answer key</summary>
+
+                <ol>
+                    <li>A social engineering attack that tricks people into revealing information.</li>
+                    <li>support@paypa1-help.com, because it uses the number 1 instead of the letter l.</li>
+                    <li>Open the official site yourself and check, instead of using the link.</li>
+                    <li>invoice.pdf.exe, which is an executable disguised as a PDF.</li>
+                    <li>Hang up and call the bank's official number.</li>
+                </ol>
+
+            </details>
+
+        </section>
+
+    </main>
+
+    <!-- footer -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-container">
+
+                <div class="footer-about">
+
+                    <a href="../index.html" class="logo">
+                        <span class="logo-icon">P</span>
+                        <span class="brand-name">PHISH<span>GUARD</span></span>
+                    </a>
+
+                    <p>
+                        Building a safer digital world through
+                        cybersecurity awareness and education.
+                    </p>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h3>Quick Links</h3>
+
+                    <ul>
+                        <li><a href="learn.html">Learn</a></li>
+                        <li><a href="analysis.html">Email Analysis</a></li>
+                        <li><a href="quiz.html">Security Quiz</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h3>Resources</h3>
+
+                    <ul>
+                        <li><a href="learn.html#protection">Protection Guide</a></li>
+                        <li><a href="contact.html">Report Phishing</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>Powered By Jana Mokhtar (2026 PHISHGUARD).</p>
+                <p>Learn. Detect. Protect.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

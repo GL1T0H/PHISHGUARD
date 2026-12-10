@@ -1,0 +1,97 @@
+/* tablet */
+
+@media (max-width: 1024px) {
+
+    .nav-links {
+        gap: 16px;
+    }
+
+    .module-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+
+/* mobile */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 16px;
+        padding: 16px 0;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 60px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-content > p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .floating-card {
+        left: 10px;
+    }
+
+    .statistics {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .about-container,
+    .tips-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .module-grid,
+    .two-col,
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .page-hero h1 {
+        font-size: 34px;
+    }
+
+}
+
+
+/* small mobile */
+
+@media (max-width: 480px) {
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .form-buttons {
+        flex-direction: column;
+    }
+
+    .stat-card {
+        padding: 20px 10px;
+    }
+
+}
